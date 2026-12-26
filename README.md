@@ -17,7 +17,7 @@ An interactive Power BI dashboard developed to analyse Starbucks data and presen
 
 ## Dashboard Preview
 
-![Starbucks Power BI Dashboard](dashboard-preview.png)
+![Starbucks Power BI Dashboard](Starbucks.png)
 
 ## Project Files
 - `powerbistarbucksproject.pbix` – Power BI dashboard file.
